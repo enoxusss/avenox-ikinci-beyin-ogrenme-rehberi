@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # İkinci Beyin Akademisi
 
 AvenoxBeyin’i ve Codex ile ikinci beyin iş akışlarını adım adım öğreten Türkçe bir web rehberi. Kurulum adımlarını örnek verilerle prova edebilir, dersler ve testlerle ilerlemeni takip edebilirsin.
@@ -49,3 +50,7 @@ React, TypeScript ve Vite ile geliştirildi. Dersler, sözlük ve kaynak listele
 - macOS ve Linux adımları kaynak belgelere göre yazıldı. Bu sürümde macOS veya Linux üzerinde canlı test yapılmadı.
 - “Yayın Kiti” paketi V3.20.0 sürümünde veya `main` dalında doğrulanamadı. Derste bu açıkça belirtilir.
 - Codex Desktop’ta otomatik hook teslimi depo belgelerinde de doğrulanmamış olarak geçer.
+=======
+# avenox-ikinci-beyin-ogrenme-rehberi
+AvenoxBeyin’i ve Claude Code/Codex/Antigravity ile ikinci beyin iş akışlarını öğreten Türkçe, etkileşimli rehber. Adım adım kurulum, uygulamalı simülasyonlar, kavram haritası ve kısa testler içerir.
+>>>>>>> 2b60a7c33213f00dd2a123231842f173a4904697
