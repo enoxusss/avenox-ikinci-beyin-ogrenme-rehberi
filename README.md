@@ -1,7 +1,7 @@
 <<<<<<< HEAD
 # İkinci Beyin Akademisi
 
-AvenoxBeyin’i ve Codex ile ikinci beyin iş akışlarını adım adım öğreten Türkçe bir web rehberi. Kurulum adımlarını örnek verilerle prova edebilir, dersler ve testlerle ilerlemeni takip edebilirsin.
+AvenoxBeyin’i ve Codex/Claude Code/Antigravity ile ikinci beyin iş akışlarını adım adım öğreten Türkçe bir web rehberi. Kurulum adımlarını örnek verilerle prova edebilir, dersler ve testlerle ilerlemeni takip edebilirsin.
 
 Rehberin sürüm kapsamı **AvenoxBeyin V3.20.0** ve kaynak inceleme tarihi **3 Aralık 2026**. AvenoxBeyin’in kurulum paketi ve güncel belgeleri kendi deposunda yayımlanır. [V3.20.0 sürüm notları](https://github.com/avenoxai/avenoxbeyin/releases/tag/v3.20.0) · [AvenoxBeyin deposu](https://github.com/avenoxai/avenoxbeyin)
 
