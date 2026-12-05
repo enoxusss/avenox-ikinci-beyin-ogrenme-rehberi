@@ -1,0 +1,21 @@
+.lesson-setup-selection {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin-top: 16px;
+}
+
+.lesson-setup-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 5px;
+  border: 1px solid var(--glass-border);
+  border-radius: 14px;
+  background: var(--glass-bg-subtle);
+}
+
+.lesson-setup-options .btn {
+  padding: 7px 11px;
+}

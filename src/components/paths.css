@@ -1,0 +1,121 @@
+.paths { display: grid; gap: 22px; }
+.paths h1, .paths h2 { font-family: var(--font-display); letter-spacing: -0.02em; margin: 0; }
+.paths-head h1 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); margin-bottom: 8px; }
+.paths-head p { margin: 0; color: var(--text-secondary); max-width: var(--measure); }
+
+.paths-resume {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 20px;
+  border: 1px solid var(--accent-line);
+  border-radius: var(--r-xl);
+  background: var(--accent-soft);
+}
+.paths-resume h2 { font-size: 1.12rem; margin: 2px 0 4px; }
+.paths-resume p { margin: 0; color: var(--text-secondary); font-size: 0.86rem; }
+.paths-eyebrow { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+
+.paths-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.paths-tab {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+  min-height: 44px;
+  padding: 14px;
+  text-align: left;
+  font: inherit;
+  color: var(--text-primary);
+  background: var(--surface-1);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--r-lg);
+  cursor: pointer;
+  transition: border-color var(--dur-1) ease, background-color var(--dur-1) ease, transform var(--dur-1) var(--ease-out);
+}
+.paths-tab:hover { border-color: var(--glass-border-strong); transform: translateY(-2px); }
+.paths-tab[aria-selected='true'] { border-color: var(--accent); background: var(--accent-soft); }
+.paths-tab-level { font-size: 0.72rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; }
+.paths-tab-title { font-weight: 650; font-size: 0.94rem; line-height: 1.3; }
+.paths-tab-count { font-size: 0.76rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.paths-tab-meter { display: block; height: 4px; border-radius: 999px; background: var(--surface-3); overflow: hidden; }
+.paths-tab-meter > span { display: block; height: 100%; background: var(--accent); transform-origin: left; transition: transform var(--dur-2) var(--ease-out); }
+
+.paths-panel { padding: 20px; border: 1px solid var(--glass-border); border-radius: var(--r-xl); background: var(--glass-bg-subtle); }
+.paths-panel-head { display: flex; justify-content: space-between; gap: 20px; margin-bottom: 16px; }
+.paths-panel-head h2 { font-size: 1.25rem; margin-bottom: 8px; }
+.paths-panel-head p { margin: 0 0 4px; font-size: 0.92rem; color: var(--text-secondary); max-width: 60ch; }
+.paths-panel-side { display: grid; justify-items: end; align-content: start; gap: 8px; flex-shrink: 0; }
+.paths-big { font-family: var(--font-display); font-size: 1.8rem; font-weight: 750; font-variant-numeric: tabular-nums; line-height: 1; }
+.paths-muted { display: inline-flex; align-items: center; gap: 5px; font-size: 0.8rem; color: var(--text-muted); }
+
+.paths-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.paths-step {
+  display: grid;
+  grid-template-columns: 22px 28px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 52px;
+  padding: 8px 12px;
+  font: inherit;
+  text-align: left;
+  color: var(--text-primary);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--r-md);
+  cursor: pointer;
+  transition: background-color var(--dur-1) ease, border-color var(--dur-1) ease;
+}
+.paths-step:hover { background: var(--surface-3); }
+.paths-steps li[data-state='next'] .paths-step { border-color: var(--accent-line); background: var(--surface-1); }
+.paths-step-icon { color: var(--text-muted); display: inline-flex; }
+.paths-steps li[data-state='done'] .paths-step-icon { color: var(--success); }
+.paths-steps li[data-state='next'] .paths-step-icon { color: var(--accent); }
+.paths-step-num { font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-muted); }
+.paths-step-body { display: grid; gap: 2px; min-width: 0; }
+.paths-step-title { font-weight: 600; font-size: 0.93rem; }
+.paths-steps li[data-state='done'] .paths-step-title { color: var(--text-secondary); }
+.paths-step-meta { font-size: 0.78rem; color: var(--text-muted); }
+.paths-step-tag { font-size: 0.72rem; font-weight: 700; padding: 3px 8px; border-radius: 999px; color: var(--on-accent); background: var(--accent); }
+
+.paths-modules h2 { font-size: 1.1rem; margin-bottom: 10px; }
+.paths-modules ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.paths-module {
+  display: grid;
+  grid-template-columns: 30px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 48px;
+  padding: 8px 12px;
+  font: inherit;
+  text-align: left;
+  color: var(--text-primary);
+  background: var(--surface-1);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--r-md);
+  cursor: pointer;
+  transition: border-color var(--dur-1) ease, transform var(--dur-1) var(--ease-out);
+}
+.paths-module:hover { border-color: var(--glass-border-strong); transform: translateY(-1px); }
+.paths-module-num { font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent); font-weight: 600; }
+.paths-module-body { display: grid; gap: 6px; min-width: 0; }
+.paths-module-title { font-weight: 600; font-size: 0.9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.paths-module-count { font-size: 0.76rem; color: var(--text-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+@media (max-width: 900px) {
+  .paths-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .paths-panel-head { flex-direction: column; }
+  .paths-panel-side { justify-items: start; }
+}
+@media (max-width: 560px) {
+  .paths-resume { flex-direction: column; align-items: flex-start; }
+  .paths-tabs, .paths-modules ul { grid-template-columns: 1fr; }
+  .paths-step { grid-template-columns: 22px 1fr auto; }
+  .paths-step-num { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .paths-tab, .paths-module, .paths-tab-meter > span { transition: none; }
+  .paths-tab:hover, .paths-module:hover { transform: none; }
+}
