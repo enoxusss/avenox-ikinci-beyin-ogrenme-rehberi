@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # İkinci Beyin Akademisi
 
 AvenoxBeyin’i ve Codex/Claude Code/Antigravity ile ikinci beyin iş akışlarını adım adım öğreten Türkçe bir web rehberi. Kurulum adımlarını örnek verilerle prova edebilir, dersler ve testlerle ilerlemeni takip edebilirsin.
